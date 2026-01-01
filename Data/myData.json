@@ -1,0 +1,216 @@
+[
+	{
+		"filter_id":1,
+		"products":[{
+			"product_id":1,
+			"product_name":"electric cooker",
+			"imgSrc":"Images/Home Appliances/electric cooker.jpg",
+			"price":4000
+
+		},
+		{
+			"product_id":2,
+			"product_name":"washing machine",
+			"imgSrc":"Images/Home Appliances/washing machine.png",
+			"price":10000
+
+		},
+		{
+			"product_id":3,
+			"product_name":"whisk",
+			"imgSrc":"Images/Home Appliances/whisk.jpeg",
+			"price":300
+
+		},
+		{
+			"product_id":4,
+			"product_name":"mixer",
+			"imgSrc":"Images/Home Appliances/mixer.jpg",
+			"price":5500
+		},
+		{
+			"product_id":5,
+			"product_name":"ironbox",
+			"imgSrc":"Images/Home Appliances/ironbox.png",
+			"price":4500
+
+		},
+		{
+			"product_id":6,
+			"product_name":"cooker",
+			"imgSrc":"Images/Home Appliances/cooker.webp",
+			"price":2000
+
+		}]
+		
+		
+	},
+	{
+		"filter_id":2,
+		"products":[{
+			"product_id":7,
+			"product_name":"Casual Wear",
+			"imgSrc":"Images/Men's Wear/mens wear01.jpg",
+			"price":500
+
+		},
+		{
+			"product_id":8,
+			"product_name":"SmartCasual Wear",
+			"imgSrc":"Images/Men's Wear/menwear02.jpg",
+			"price":1999
+		},
+		{
+			"product_id":9,
+			"product_name":"Formal Wear",
+			"imgSrc":"Images/Men's Wear/menwear03.jpg",
+			"price":1800
+		},
+		{
+			"product_id":10,
+			"product_name":"Tradional wear",
+			"imgSrc":"Images/Men's Wear/menwear04.jpg",
+			"price":1850
+		},
+		{
+			"product_id":11,
+			"product_name":"Street Wear",
+			"imgSrc":"Images/Men's Wear/menwear05.jpg",
+			"price":1500
+
+		},
+		{
+			"product_id":12,
+			"product_name":"SemiFormal",
+			"imgSrc":"Images/Men's Wear/menwear06.jpg",
+			"price":1600
+		}]
+		
+	},
+	{
+		"filter_id":3,
+		"products":[{
+			"product_id":13,
+			"product_name":"Shirt-Dress",
+			"imgSrc":"Images/Women's Wear/women wear 02.jpg",
+			"price":2000
+
+		},
+		{
+			"product_id":14,
+			"product_name":"Kurti-Set",
+			"imgSrc":"Images/Women's Wear/women wear01.jpg",
+			"price":2500
+		},
+		{
+			"product_id":15,
+			"product_name":"MidiDress",
+			"imgSrc":"Images/Women's Wear/women wear06.jpg",
+			"price":1000
+		},
+		{
+			"product_id":16,
+			"product_name":"Gown",
+			"imgSrc":"Images/Women's Wear/womens wear - sider.webp",
+			"price":1500
+		},
+		{
+			"product_id":17,
+			"product_name":"Yellow Shirt-Dress",
+			"imgSrc":"Images/Women's Wear/womens wear04.jpg",
+			"price":3000
+		},
+		{
+			"product_id":18,
+			"product_name":"Casual",
+			"imgSrc":"Images/Women's Wear/women wear05.jpg",
+			"price":4000
+		}]
+	
+	},
+	{
+		"filter_id":4,
+		"products":[{
+			"product_id":19,
+			"product_name":"Biscoff",
+			"imgSrc":"Images/Foods/biscoff slider.jpg",
+			"price":800
+
+		},
+		{
+			"product_id":20,
+			"product_name":"Gulkand Petal",
+			"imgSrc":"Images/Foods/gulkand petal.jpg",
+			"price":1000
+		},
+		{
+			"product_id":21,
+			"product_name":"Kombu Honey",
+			"imgSrc":"Images/Foods/honey.jpg",
+			"price":1200
+		},
+		{
+			"product_id":22,
+			"product_name":"Moringa Honey",
+			"imgSrc":"Images/Foods/moringa honey.jpg",
+			"price":1300
+		},
+		{
+			"product_id":23,
+			"product_name":"Paruthi Paal",
+			"imgSrc":"Images/Foods/paruthipaal.jpg",
+			"price":1700
+		},
+		{
+			"product_id":24,
+			"product_name":"UluthamKanji",
+			"imgSrc":"Images/Foods/ULUTHAMKANJI-01.webp",
+			"price":1980
+		}]
+	},
+	{
+		"filter_id":5,
+		"products":[{
+			"product_id":25,
+			"product_name":"Thrones and Roses",
+			"imgSrc":"Images/Books/books01.jpg",
+			"price":600
+
+
+		},
+		{
+			"product_id":26,
+			"product_name":"Think And Grow Rich",
+			"imgSrc":"Images/Books/books03.jpg",
+			"price":650
+		},
+		{
+			"product_id":27,
+			"product_name":"Miracles Of Your Mind",
+			"imgSrc":"Images/Books/books04.jpg",
+			"price":500
+
+		},
+		{
+			"product_id":28,
+			"product_name":"7 Habits",
+			"imgSrc":"Images/Books/books05.jpg",
+			"price":680
+		},
+		{
+			"product_id":29,
+			"product_name":"Really Good Actually",
+			"imgSrc":"Images/Books/books02.jpg",
+			"price":700
+
+		},
+		{
+			"product_id":30,
+			"product_name":" You're Born To Blossom",
+			"imgSrc":"Images/Books/books06.jpg",
+			"price":890
+		}]
+	}
+
+
+]
